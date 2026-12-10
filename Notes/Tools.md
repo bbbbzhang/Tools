@@ -872,6 +872,24 @@ YUZU识别不了需要NS固件为20.0+的游戏文件
 
 ```
 
+##### Eglantine
+
+```
+
+PokeDinnerEglantine
+
+
+
+```
+
+##### Lichii
+
+```
+
+
+
+```
+
 ##### Blastem
 
 ```
