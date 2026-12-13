@@ -470,8 +470,8 @@ v1.5.78.11833
 C:\Users\19654\AppData\LocalLow\Team Cherry\Hollow Knight
 
 空洞骑士-丝之歌
-FIT
-v1.0.29315
+RUNE
+v1.1.33339
 C:\Users\19654\AppData\LocalLow\Team Cherry\Hollow Knight Silksong
 
 迈阿密热线1
@@ -1041,7 +1041,7 @@ STEAM
 最终幻想16
 
 最终幻想-共鸣
-虚拟机破解
+voices38
 
 浮岛物语
 解决帧数不足问题
