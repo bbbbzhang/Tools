@@ -366,6 +366,8 @@ C:\Users\19654\AppData\Roaming\Goldberg SteamEmu Saves\settings
 voices38
 v1.4.1
 
+影之刃-零
+voices38
 
 ```
 
@@ -1145,6 +1147,10 @@ Tenoke
 
 永恒传说 重制版
 Goldberg
+
+暗喻幻想
+v1.0.13.0
+voices38
 
 ```
 
