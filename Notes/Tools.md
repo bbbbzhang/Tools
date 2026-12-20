@@ -10,16 +10,8 @@
 
 
 
-
-雷克沙 A2 256G TF卡
-无
-Android
-Pictures
-微信备份
-
-
-仙仙兔解压密码是xxt
-xyg688.com
+仙仙，解压密码：xxt
+小妖怪，解压密码：xyg688.com
 
 
 https://api.sub-100.one/link/EABIsIDkna2LW602?clash=3
@@ -27,11 +19,6 @@ https://api.sub-100.one/link/EABIsIDkna2LW602?clash=3
 https://sub1.smallstrawberry.com/api/v1/client/subscribe?token=ce04c33c548d693a34cbb500bc5e25bb&flag=shadowrocket
 
 
-通过网盘分享的文件：20200301
-链接: 
-https://pan.baidu.com/s/1CtEw9SPGRrIZE1FFv5xd8w?pwd=0000
-提取码:
-0000
 
 
 
@@ -427,6 +414,35 @@ ps4购买需知
 但是这个只是停用特斯拉平台。在tf：atmosphere/contents/下面还有其它带有启动器的插件。
 
 TF卡要格式化成FAT32
+
+异形战机-Delta HD
+打开后便黑屏死机，需要重新启动游戏
+
+密特罗德Prime4
+不支持底座模式插件
+需要21.0.0系统
+
+大逆转裁判合集 汉化版
+设置中文的方法：进Option-Language-Text选日
+
+百度网盘提示，含违规内容，需压缩加密上传
+拣爱 更新
+洛克人EXE2 DLC
+怪物猎人-物语1 本体
+
+安装后会报错，无法启动游戏
+勇者斗恶龙1&2 重制版 DLC 2、4、5
+怪物猎人-崛起 部分DLC
+集合啦！动物森友会 DLC
+
+
+```
+
+#### NS2
+
+```
+
+
 
 
 ```
@@ -834,12 +850,15 @@ Eden/user/nand/user/Contents/registered
 汉化补丁
 Eden/user/sdmc/atmosphere/contents
 
+传说之下汉化补丁
+Eden/user/sdmc/atmosphere/contents/010080B00AD66000/romfs
+
 不要设置抗锯齿
  
 OpenGL模式
 异形战机Final2、大神
 
-原始分辨率
+需要设置为原始分辨率
 重力回路
 
 无加速快捷键
@@ -847,26 +866,8 @@ OpenGL模式
 点击设置闪退
 原因：控制器配置不能保存中文名称
 
-传说之下汉化补丁
-Eden/user/sdmc/atmosphere/contents/010080B00AD66000/romfs
-
 YUZU识别不了需要NS固件为20.0+的游戏文件
 
-密特罗德Prime4
-不支持底座模式插件
-需要21.0.0系统
-
-大逆转裁判合集 汉化版
-设置中文的方法：进Option-Language-Text选日
-
-百度网盘提示，含违规内容，需压缩加密上传
-拣爱 更新
-洛克人EXE2 DLC
-
-安装部分dlc后会报错
-勇者斗恶龙1&2 重制版 DLC 2、4、5
-怪物猎人-崛起
-集合啦！动物森友会
 
 
 
@@ -875,6 +876,7 @@ YUZU识别不了需要NS固件为20.0+的游戏文件
 ##### Eglantine
 
 ```
+NS2模拟器
 
 PokeDinnerEglantine
 
@@ -885,7 +887,7 @@ PokeDinnerEglantine
 ##### Lichii
 
 ```
-
+NS2模拟器
 
 
 ```
